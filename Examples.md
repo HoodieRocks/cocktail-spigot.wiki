@@ -51,5 +51,3 @@ Example Usage(s):
 ## Timer
 
 The timer command is a simple command that run a function after a certain number of ticks. This can cut down on the clutter of scoreboard timers and in some cases, may be faster than scoreboard timers
-
-# More examples soon
