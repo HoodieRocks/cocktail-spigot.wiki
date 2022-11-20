@@ -36,7 +36,7 @@ When ran, the result is stored in a scoreboard
 
 Example Usage: `/damage @e 4.26`
 
-### Velocity
+## Velocity
 
 The velocity command is actually quite fun while still being incredibly useful. The velocity command has 3 "modes"
 - `relative` mode sets the velocity relative to the entity's [local coordinates](https://minecraft.fandom.com/wiki/Coordinates#Local_coordinates) (^)
