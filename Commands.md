@@ -10,7 +10,7 @@ These are commands that test or verify that many parts of Cocktail are running c
 
 To test if Cocktail is installed correctly, you can do `/minecraft:test` if it shows up and runs, congrats! You have correctly installed Cocktail
 
-## CTVersion
+## Cocktail Version
 
 Sometimes when you don't know the version or don't have access to server files, you want to know what version of Cocktail is being used on the server. Newer versions of Cocktail contain fancy new features which won't run on older versions of Cocktail. You can check your version of Cocktail by running `/ctversion`
 
