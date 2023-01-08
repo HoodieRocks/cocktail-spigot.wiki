@@ -1,5 +1,3 @@
-> Some examples can be found at https://github.com/Daily-Datapackers/cocktail-tester-datapack
-
 Cocktail features many commands, some of which have a confusing syntax or are not very descriptive of how they can be used
 
 ## Cocktail
