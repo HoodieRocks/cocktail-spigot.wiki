@@ -2,7 +2,7 @@
 
 `Q:` **My text editor is saying it doesn't recognize the commands! How do I fix this?**
 
-`A:` Datapack extensions or plugins for VSCode and other text editors don't like when custom commands are used. The best way to solve this issue is ignore the commands
+`A:` Datapack extensions or plugins for VSCode and other text editors don't like when custom commands are used. The best way to solve this issue is ignore the errors
 
 ***
 
